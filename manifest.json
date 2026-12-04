@@ -1,9 +1,9 @@
 {
-  "version": "1.0.61",
+  "version": "1.0.62",
   "board": "xiao_s3_light_v3",
-  "url": "https://github.com/JujuVass/firmware-esp32s3-ota/releases/download/v1.0.61/update_1.0.61.tar",
-  "size": 2340864,
-  "sha256": "912b52477b059147b5c5babcdc129722a11316af89e3164b8763805f05c33ba5",
-  "changelog": "fixes",
-  "date": "2026-12-03T22:32:54Z"
+  "url": "https://github.com/JujuVass/firmware-esp32s3-ota/releases/download/v1.0.62/update_1.0.62.tar",
+  "size": 2345472,
+  "sha256": "3eb5b855195d56843056a8cf9e01258da6eea87b5b3c22a9e7032af8d04a8ab0",
+  "changelog": "new waveforms",
+  "date": "2026-12-04T00:07:09Z"
 }
