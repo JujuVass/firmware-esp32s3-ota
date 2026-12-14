@@ -1,9 +1,9 @@
 {
-  "version": "1.0.64",
+  "version": "1.0.65",
   "board": "xiao_s3_light_v3",
-  "url": "https://github.com/JujuVass/firmware-esp32s3-ota/releases/download/v1.0.64/update_1.0.64.tar",
-  "size": 2409472,
-  "sha256": "f3abca6e0359d5ba6ae2f47dfd5944f21938a41397388a769a65a69cf77e3f04",
+  "url": "https://github.com/JujuVass/firmware-esp32s3-ota/releases/download/v1.0.65/update_1.0.65.tar",
+  "size": 2411008,
+  "sha256": "31b387621c3d4ead0850a0b935c2d3b0225a072a39c2a4d0044feb75d96399d9",
   "changelog": "Migration Arduino 4.0.0",
-  "date": "2026-12-14T18:24:49Z"
+  "date": "2026-12-14T22:22:23Z"
 }
